@@ -16,7 +16,7 @@ I value continuous learning, careful engineering, and the opportunity to work ac
 
 ## Selected projects
 
-- **[isere](https://github.com/jeeyo/isere)** - runs JavaScript serverless functions for microcontrollers using FreeRTOS and QuickJS/JerryScript
+- **[isere](https://github.com/jeeyo/isere)** - runs JavaScript serverless functions for microcontrollers using FreeRTOS and QuickJS/JerryScript, live at [jeee.you](https://jeee.you)
 - **[money-hater](https://github.com/jeeyo/money-hater)** - transforms travel photos and receipts into a timeline of places, trips, and expenses, with contextual destination recommendations
 - **[wordle-optimizer](https://github.com/jeeyo/wordle-optimizer)** - optimizes Wordle guesses with LLM
 - **[battleship-p2p](https://github.com/jeeyo/battleship-p2p)** - implements direct peer-to-peer browser gameplay using WebRTC
