@@ -1,10 +1,10 @@
 # Hi, I'm Natchanon (Jeeyo) 👋
 
-I'm a technology enthusiast based in Bangkok, Thailand 🇹🇭. I enjoy understanding systems in depth, exploring their boundaries, and finding thoughtful ways to connect technologies across different layers.
-
-My interests span AI, web platforms, self-hosted infrastructure, embedded systems, and microcontrollers. I am particularly drawn to projects that reveal how the underlying technology works and turn experimental ideas into practical tools.
-
-I value continuous learning, careful engineering, and the opportunity to work across abstraction levels—from user-facing applications to constrained devices.
+I'm a software engineer in Bangkok. I like taking an idea from one layer of computing
+and seeing whether it holds up on another, such as JavaScript on a
+microcontroller, or a team of coding agents with no lead agent.
+Most of what I build ends up running at home: on a small Kubernetes cluster, or on a
+board plugged into my router.
 
 ## Areas of interest
 
